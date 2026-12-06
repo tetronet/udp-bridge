@@ -32,7 +32,7 @@ Create `config.txt` file in the same directory, as the executable file and follo
    Example:
    ```
    server
-   ws://data-set.su:30000/
+   wss://data-set.su:3000/
    127.0.0.1
    5000
    unverbose
@@ -62,7 +62,7 @@ Create `config.txt` file in the same directory, as the executable file and follo
    ```
    ```
    client
-   ws://data-set.su:30000/
+   wss://data-set.su:3000/
    <address of the TTOI-UDP>
    5000
    unverbose
